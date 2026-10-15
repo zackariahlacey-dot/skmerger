@@ -112,6 +112,7 @@ const listings = [
     askingPrice: "$1,030,000",
     cashflow: null,
     status: "Active",
+    underContract: true,
     highlights: [
       "$2.1M–$2.5M consistent historical revenue",
       "154 weekly service accounts within a 3,500-pool territory",
@@ -128,7 +129,7 @@ const listings = [
     state: "Florida",
     image: "/papbasic1.jpg",
     annualSales: "$662,000",
-    askingPrice: "$249,000",
+    askingPrice: "$199,000",
     cashflow: null,
     status: "Active",
     highlights: [
@@ -142,6 +143,27 @@ const listings = [
     ],
     description:
       "A rare, priced-to-sell Pinch A Penny opportunity in one of Miami's most desirable service territories. This location combines steady retail performance with a well-developed pool service route of 51 weekly accounts generating $8,000 in recurring monthly revenue. Complete with two service trucks and an experienced, trained staff already in place, this is a true turnkey acquisition for an owner-operator ready to step in and run.",
+  },
+  {
+    id: 9,
+    title: "Pinch A Penny – Titusville",
+    location: "Titusville, Florida",
+    state: "Florida",
+    image: "/PAP generic.jpg",
+    annualSales: "$2,600,000",
+    askingPrice: "$1,700,000",
+    cashflow: "$442,000",
+    status: "Active",
+    highlights: [
+      "$2.6M in annual sales",
+      "$442K 2025 cashflow",
+      "HUGE pool routes generating over $500,000/year",
+      "Rapidly growing remodel/resurface department",
+      "Expert staff and management in place",
+      "Streamlined, efficient processes for incoming buyer",
+    ],
+    description:
+      "Don't miss this MASSIVE, mature, cash-flowing pool business located along Florida's Space Coast! Expert staff and management is in place that runs the business. The processes are streamlined and efficient for incoming buyer. Consistently solid Retail store + HUGE pool routes generating over $500,000/year + a rapidly growing Remodel/Resurface department: Multiple streams of revenue!",
   },
 ];
 
@@ -222,6 +244,14 @@ export default function HomePage() {
                   className="card-lift bg-white rounded-2xl overflow-hidden"
                   style={{ border: "1px solid #e2e8f0", boxShadow: "0 2px 8px rgba(0,0,0,0.07)" }}
                 >
+                  {"underContract" in listing && listing.underContract && (
+                    <div
+                      className="px-6 py-5 text-center text-3xl font-extrabold uppercase tracking-widest"
+                      style={{ backgroundColor: "#facc15", color: "#0c2340" }}
+                    >
+                      Under-Contract
+                    </div>
+                  )}
                   {/* Card header */}
                   <div
                     className="px-6 py-5"
