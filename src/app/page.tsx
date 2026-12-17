@@ -12,10 +12,11 @@ const listings = [
     image: "/margate.png",
     annualSales: "$626,000",
     askingPrice: "$265,000",
-    cashflow: "Contact for Details",
+    cashflow: "$99,282",
     status: "Active",
     highlights: [
       "$626K in 2025 sales",
+      "Cash Flow (SDE): $99,282",
       "Consistent retail sales",
       "Undeveloped service territory of 6,500+ pools",
       "Low overhead with high growth potential",
@@ -90,7 +91,7 @@ const listings = [
     state: "Florida",
     image: "/papbasic1.jpg",
     annualSales: "$1,230,000",
-    askingPrice: "$720,000",
+    askingPrice: "$685,000",
     cashflow: null,
     status: "Active",
     highlights: [
@@ -164,6 +165,27 @@ const listings = [
     ],
     description:
       "Don't miss this MASSIVE, mature, cash-flowing pool business located along Florida's Space Coast! Expert staff and management is in place that runs the business. The processes are streamlined and efficient for incoming buyer. Consistently solid Retail store + HUGE pool routes generating over $500,000/year + a rapidly growing Remodel/Resurface department: Multiple streams of revenue!",
+  },
+  {
+    id: 10,
+    title: "Sarasota County Pinch A Penny",
+    location: "Sarasota County, FL",
+    state: "Florida",
+    image: "/papbasic2.jpg",
+    annualSales: "$1.45M",
+    askingPrice: "$895,000",
+    cashflow: "$281,000",
+    status: "Active",
+    highlights: [
+      "Cash Flow (SDE): $281,000",
+      "~215 weekly pool service accounts – only ~4% of the 5,375 pools in the territory, huge room to grow",
+      "Store fully rebuilt in 2025 (new roof, A/C, flooring, fixtures, registers & signage)",
+      "5 wrapped service vehicles included in the sale",
+      "Experienced staff in place",
+      "Upside to add resurfacing/renovation services",
+    ],
+    description:
+      "A long-established Pinch A Penny in an affluent, pool-heavy coastal market, with a fully renovated store and a renewed franchise agreement. Approximately 215 weekly pool service accounts provide a strong recurring revenue base! Growing the routes + adding Resurfacing & Renovation show HUGE potential.",
   },
 ];
 
